@@ -1,0 +1,17 @@
+name: class-action-hero
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: search
+  tags:
+    - search
+    - legal
+    - remote
+about:
+  title: Class Action Hero
+  description: Open U.S. class action settlements with claim deadlines, fund amounts, eligibility and proof requirements, claim kits, and payout status for closed cases. Free read-only tools, no account or API key required.
+  icon: https://www.google.com/s2/favicons?domain=classactionhero.app&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://mcp.classactionhero.app/mcp
